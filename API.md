@@ -1,0 +1,1 @@
+The API module is the API for interacting with the Helioviewer server which provides the images and positional information for the observatories. Any server endpoints needed by the application should have an associated function in `helioviewer.js`
