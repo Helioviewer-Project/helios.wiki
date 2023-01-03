@@ -11,5 +11,6 @@ Each component is broken down in the following pages, starting from left to righ
 
 1. [[User Interface]]
 2. [[Scene]]
-3. [[Images]]
-4. [[API]]
+3. [[Model Objects]]
+4. [[Images]]
+5. [[API]]
