@@ -1,6 +1,6 @@
 Welcome!
 
-If you're here, I expect you're looking to make some contributions to this project. We appreciate your interest and your future contributions!
+This guide intends to give an overview of Helios's software architecture. These are the components that make up the application and how each component works.
 
 You have probably seen this complicated looking design graphic on the front page
 ![Design](https://camo.githubusercontent.com/346277053bc3c9774e912aebe9ebf27bbc1c940fe031e795ad7081466beb4ad8/68747470733a2f2f6269742e6c792f33527664497465)
