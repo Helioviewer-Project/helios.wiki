@@ -25,3 +25,5 @@ The first run may take some time while docker creates the containers. Later runs
 Wait for docker to finish starting up the containers, and then go to [localhost:8000](http://localhost:8000).
 
 You should see Helios load up, running out of the containers and source code on your PC.
+
+At this point you can review the [[Development Guide]] to get an idea of how the application is implemented.
