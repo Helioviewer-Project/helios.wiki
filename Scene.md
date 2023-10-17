@@ -13,5 +13,5 @@ Since the models each have a list of textures with timestamps, when the Scene ti
 `RemoveFromScene()` is used to remove specific models from the scene that are no longer required.
 
 ## Callbacks
-The scene contains some callbacks which are used to notify the UI elements of changes to the scene. When the scene time is updated either by animation or by manually changing it, the scene has allows the UI to register listeners to be notified of changes. This is the way that the scene time on the front end stays up to date with the actual scene time stored in this module.
+The scene contains some callbacks which are used to notify the UI elements of changes to the scene. Typically the UI's React state will be updated in these callbacks.
 
