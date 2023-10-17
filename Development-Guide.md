@@ -17,3 +17,8 @@ Relevant Links:
 - [[Models]]
 - [[API]]
 - [[Renderer]]
+
+## JavaScript / TypeScript
+Helios started out using javascript, while newer modules are created with typescript (preferred).
+
+If you're looking for a relatively easy contribution, migrating existing javascript files to typescript and adding variable and return types would be helpful. Most javascript files are using [jsdoc](https://jsdoc.app/) syntax to describe variable types and return values.
